@@ -8,6 +8,12 @@ compatibility: Claude Code, Codex, OpenCode
 
 Use Blytz Intelligence only for the user's connected paid-marketing accounts. The Blytz MCP server is the source of truth for its current tools and input schemas.
 
+## Available actions
+
+Blytz exposes read tools and governed write tools. Do not describe Blytz as
+read-only when the live tool list exposes the relevant `*.prepare` and
+`*.confirm` operations. Use only operations returned by the live MCP tool list.
+
 ## Start safely
 
 1. Discover the live tool list before relying on an unfamiliar tool or parameter.

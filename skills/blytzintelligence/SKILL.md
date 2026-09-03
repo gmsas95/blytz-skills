@@ -1,7 +1,7 @@
 ---
 name: blytzintelligence
 description: Use when a user asks to analyze connected paid-marketing accounts, campaigns, or performance, or requests a governed advertising change through Blytz Intelligence MCP.
-compatibility: Claude Code, Codex, OpenCode
+compatibility: Claude Code, Codex, OpenCode, Gemini CLI
 ---
 
 # Blytz Intelligence
@@ -21,6 +21,18 @@ Use these sources in descending order of authority:
 Never infer a provider capability, field name, enum, asset relationship, or compatibility rule from memory when the live server can answer it. Never call a provider API directly when the Blytz MCP surface is available.
 
 Blytz may connect to multiple advertising providers. Do not assume that a Meta campaign, Google campaign, or TikTok campaign has the same hierarchy, objective names, identifiers, creative rules, or conversion setup. Treat every provider connection as a separately scoped system.
+
+## Current beta posture
+
+For eligible customer-beta organizations, Blytz exposes its supported typed
+Meta read and write inventory. Account or Workspace scope, provider
+capability, durable entitlement, and explicit human confirmation still govern
+every write. Treat operations outside the live tool list as unsupported; never
+replace an unavailable Blytz operation with a raw provider API call.
+
+When this skill is used from Gemini CLI, keep the Blytz MCP server untrusted
+and Gemini's default approval mode enabled. Never use `--yolo` for Blytz
+operations.
 
 ## Canonical advertising plan
 
